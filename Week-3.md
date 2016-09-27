@@ -14,5 +14,5 @@ I messed around with the code and eventually discovered there is something wrong
 ![](http://i.imgur.com/ZWerYMM.png)
 
 #9/27/16:
-Today, Nate immediately knew how to fix the button problam: add OFF to the states .comm file and then generate a new states.js file.
+Today, Nate immediately knew how to fix the button problem: add OFF to the states .comm file and then generate a new states.js file.
 I did this and the buttons now work!
