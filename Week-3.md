@@ -12,3 +12,5 @@ I talked with Mr. Tran and he could not figure out the cause of the error either
 I messed around with the code and eventually discovered there is something wrong with my `changeState` but I don't know what the problem is and I don't know how to fix it.
 ![](http://i.imgur.com/ER1jtbv.png)
 ![](http://i.imgur.com/ZWerYMM.png)
+
+#9/27/16:
