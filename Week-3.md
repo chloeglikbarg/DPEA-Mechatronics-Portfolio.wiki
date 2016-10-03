@@ -16,3 +16,23 @@ I messed around with the code and eventually discovered there is something wrong
 #9/27/16:
 Today, Nate immediately knew how to fix the button problem: add OFF to the states .comm file and then generate a new states.js file.
 I did this and the buttons now work!
+
+#9/28/16:
+Today I drove to San Francisco to begin the DPEA Trip #1.
+Earlier that morning, I had gone over GroupMe with John Dent.
+I added all the students and teachers to a group and sent out welcome messages, etc.
+
+#9/29/16:
+Today we took a tour of Autodesk, where they gave us a tutorial on their Fusion software.
+Then, we went to the Exploratorium and engaged with the interactive exhibits.
+After that, we walked to Musee Mechanique and viewed antique arcades.
+
+I made a chair with a wind blocking design.
+![](http://i.imgur.com/uIltWs4.jpg)
+
+Carrie and I made the rings form a circle and the metal powder form a bridge using their magnetic properties.
+![](http://i.imgur.com/NgYLfMP.jpg)
+![](http://i.imgur.com/iMPV273.jpg)
+
+Ryan and I were disappointed to see the lack of movement/action at this old arcade.
+![](http://i.imgur.com/J5CE638.jpg)
