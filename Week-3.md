@@ -56,10 +56,12 @@ Carrie and I enjoyed sitting in the self-driving car and imagining what it would
 Today was our last day in San Francisco.
 
 We first stopped at the Golden Gate Bridge to take some touristy photos:
-
+![](http://i.imgur.com/BxEXsYB.jpg)
 
 Then we went to the SF MOMA and Carrie and I viewed the pop and minimalistic pieces displayed on the fifth floor:
-
+![](http://i.imgur.com/x0tyErH.jpg)
+![](http://i.imgur.com/GykVK1r.jpg)
+![](http://i.imgur.com/ipB51JQ.jpg)
 
 #10/3/16:
 Today I updated this log to include all the pictures and descriptions of the trip from last week.
