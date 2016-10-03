@@ -27,31 +27,35 @@ Today we took a tour of Autodesk, where they gave us a tutorial on their Fusion 
 Then, we went to the Exploratorium and engaged with the interactive exhibits.
 After that, we walked to Musee Mechanique and viewed antique arcades.
 
-I made a chair with a wind blocking design.
+I made a chair with a wind blocking design:
 ![](http://i.imgur.com/uIltWs4.jpg)
 
-Carrie and I made the rings form a circle and the metal powder form a bridge using their magnetic properties.
+Carrie and I made the rings form a circle and the metal powder form a bridge using their magnetic properties:
 ![](http://i.imgur.com/NgYLfMP.jpg)
 ![](http://i.imgur.com/iMPV273.jpg)
 
-Ryan and I were disappointed to see the lack of movement/action at this old arcade.
+Ryan and I were disappointed to see the lack of movement/action at this old arcade:
 ![](http://i.imgur.com/J5CE638.jpg)
 
 #9/30/16:
 Today, we started off the day at the Walt Disney Family Museum where we learned about his life and also the specific type of camera he used for filming.
 We took a smaller version of the same camera setup and made our own short animated films.
-It can be viewed here:
-https://youtu.be/8mtcNoxjpgg
+It can be viewed here: https://youtu.be/8mtcNoxjpgg.
 Then we went to Space Systems Loral, where we were able to view satellites in the process of being built, which was EXTREMELY cool!
 After, we went to SAP International and toured their office space.
+
 I still don't totally know what the company does, but their office design/art was really neat:
 ![](http://i.imgur.com/CuBGq1L.jpg)
+
 We also went to the Computer History Museum for dinner and to view the exhibits. 
+
 Carrie and I enjoyed sitting in the self-driving car and imagining what it would be like to (not) drive one:
 ![](http://i.imgur.com/Evfzxah.jpg)
 
 #10/1/16:
 Today was our last day in San Francisco.
+
 We first stopped at the Golden Gate Bridge to take some touristy photos:
+
 
 Then we went to the SF MOMA and Carrie and I viewed the pop and minimalistic pieces displayed on the fifth floor:
