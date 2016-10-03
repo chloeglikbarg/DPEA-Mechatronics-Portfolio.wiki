@@ -42,4 +42,16 @@ Today, we started off the day at the Walt Disney Family Museum where we learned 
 We took a smaller version of the same camera setup and made our own short animated films.
 It can be viewed here:
 https://youtu.be/8mtcNoxjpgg
-Then
+Then we went to Space Systems Loral, where we were able to view satellites in the process of being built, which was EXTREMELY cool!
+After, we went to SAP International and toured their office space.
+I still don't totally know what the company does, but their office design/art was really neat:
+![](http://i.imgur.com/CuBGq1L.jpg)
+We also went to the Computer History Museum for dinner and to view the exhibits. 
+Carrie and I enjoyed sitting in the self-driving car and imagining what it would be like to (not) drive one:
+![](http://i.imgur.com/Evfzxah.jpg)
+
+#10/1/16:
+Today was our last day in San Francisco.
+We first stopped at the Golden Gate Bridge to take some touristy photos:
+
+Then we went to the SF MOMA and Carrie and I viewed the pop and minimalistic pieces displayed on the fifth floor:
