@@ -36,3 +36,10 @@ Carrie and I made the rings form a circle and the metal powder form a bridge usi
 
 Ryan and I were disappointed to see the lack of movement/action at this old arcade.
 ![](http://i.imgur.com/J5CE638.jpg)
+
+#9/30/16:
+Today, we started off the day at the Walt Disney Family Museum where we learned about his life and also the specific type of camera he used for filming.
+We took a smaller version of the same camera setup and made our own short animated films.
+It can be viewed here:
+https://youtu.be/8mtcNoxjpgg
+Then
