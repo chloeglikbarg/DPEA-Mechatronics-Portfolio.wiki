@@ -59,3 +59,8 @@ We first stopped at the Golden Gate Bridge to take some touristy photos:
 
 
 Then we went to the SF MOMA and Carrie and I viewed the pop and minimalistic pieces displayed on the fifth floor:
+
+
+#10/3/16:
+Today I updated this log to include all the pictures and descriptions of the trip from last week.
+I also got the last few people to sign up on Quartzy, so now all of the seniors have an account!
