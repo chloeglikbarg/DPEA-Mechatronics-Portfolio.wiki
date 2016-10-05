@@ -66,3 +66,7 @@ Then we went to the SF MOMA and Carrie and I viewed the pop and minimalistic pie
 #10/3/16:
 Today I updated this log to include all the pictures and descriptions of the trip from last week.
 I also got the last few people to sign up on Quartzy, so now all of the seniors have an account!
+
+#10/4/16:
+Today I worked on editing the custom control panels for RobotArm and PerpetualMotion.
+I accidentally flipped the names of the files and the methods that go inside them, so I had to redo most of my work once I caught the error.
