@@ -13,9 +13,11 @@ I made little progress, as those who tried to help me with the problems I myself
 
 #10/10/16:
 Today I added in the slider to my UI, but I did not implement the code for it.
+![](http://i.imgur.com/CojngKs.png)
 
 #10/11/16:
 Today I added in the speedometer to my UI, but I did not implement the code for it.
+![](http://i.imgur.com/SLWWNXH.png)
 
 #10/13/16:
 Today I finally got help and I completed the code for my speedometer and my slider.
