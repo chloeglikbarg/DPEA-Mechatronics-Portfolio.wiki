@@ -17,4 +17,9 @@ I put in the admin page, the ball checker, and the demo buttons.
 Today Mr. Tran gave me a tour of the consoles and discussed what my next steps are.
 We agreed that working alone would be tough, but that maybe it would be the best option for me.
 I was assigned Console 3, and I looked through the hardware code on GitHub to understand each of the projects.
-I took note of which AMIBs corresponded to which projects.
+I took note of which AMIBs corresponded to which projects:
+tilty race- amib1,
+pachinko- amib2,
+rings- amib1,
+leds- amib3,
+stm- amib3.
