@@ -14,3 +14,8 @@ Today I got the Vortex.js custom scene to connect!
 No one understands why it didn't work in the first place, but I'm just happy it finally loaded.
 Then I changed the code in MagneticVortex.cpp to have code that actually corresponded to the slider on the custom scene.
 ![](http://i.imgur.com/zmodJWs.png)
+
+#10/25/16:
+Today I modified Vortex.js to make it run smoother, and I began looking over the code for the other slides and deciding which custom scene to work on next.
+Mr. Tran reviewed what he was imagining for the custom scenes for SwishyBoats.js and SpinnyLifter.js.
+I decided to start on SwishyBoats.js.
