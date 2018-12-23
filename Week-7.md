@@ -9,6 +9,6 @@ We have decided to turn the buttons into sliders, as we think they will be more 
 Then I turned the demo button on SwishyBoats.js into an image button.
 ![](http://i.imgur.com/BT1kNtV.png)
 
-# 11/1:
+# 11/1/16:
 Today I reviewed the wheel code from Console 12.
 Using the MazePlayScene.js, I should be able to somewhat create a wheel for SpinnyLifter.js.
